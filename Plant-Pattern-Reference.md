@@ -35,7 +35,7 @@ As with all JSON files, all contents in a file are contained within a single top
   <tr>
     <td><code>encoder_v</code></td>
     <td ><strong>Required</strong></td>
-    <td><code>enum&ltstring&gt; &ltstring&gt;</code></td>
+    <td><code>enum&lt;string&gt;; &lt;string&gt;;</code></td>
     <td>Specifies the decoder version applicable. This value only updates when a breaking change occurs in the decoder. Currently available value: <code>beta-1.0</code>.</td>
   </tr>
 </table>
@@ -105,7 +105,7 @@ The `Pattern` object defines a vegetation generation pattern. Besides the full d
   <tr>
     <td><code>habit</code></td>
     <td ><strong>Optional</strong></td>
-    <td><code>enum&ltstring&gt</code></td>
+    <td><code>enum&lt;string&gt;</code></td>
     <td>Indicates the growth environment of the plant. Currently, there are three options: <code>terrestrial</code> (default), <code>submerged</code>, <code>floating</code>. (Note: To implement hanging plants similar to vanilla <code>cave_vines</code>, use <code>terrestrial</code>, but this will allow it to generate on the ground as well; do not place it on the ground.)</td>
   </tr>
   <tr>
@@ -117,7 +117,7 @@ The `Pattern` object defines a vegetation generation pattern. Besides the full d
   <tr>
     <td><code>state</code></td>
     <td ><strong>Optional</strong></td>
-    <td><code>enum&ltstring&gt[]</code></td>
+    <td><code>enum&lt;string&gt;[]</code></td>
     <td>Does not affect the generation pattern. Indicates that the <code>Pattern</code> is in certain state(s) and displays warning information. Currently, only one optional value exists: <code>illegal</code> (indicates that the <code>Pattern</code> generates illegal structures and block updates must be disabled before entering the game).</td>
   </tr>
   <tr>
@@ -204,7 +204,7 @@ The `Element` object specifies a single generation unit of a `Pattern`:
     <td>Specifies how many times this unit is generated consecutively. Default is 1.</td>
   </tr>
   <tr>
-    <td><code>Variant&ltint&gt</code></td>
+    <td><code>Variant&lt;int&gt;</code></td>
     <td>Can reference a variable declared in <code>ui_properties</code> (controlled by the user).</td>
   </tr>
 </table>
