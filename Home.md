@@ -66,8 +66,8 @@ To enable these icons, you need to have the corresponding mod’s `.jar` file on
 {
 	"resources":{
 		"verdantvibes":"D:\\path\\to\\you\\mod.jar",
-        "biomesoplenty":"D:\\path\\to\\you\\mod.jar"
+                "biomesoplenty":"D:\\path\\to\\you\\mod.jar"
     }
 }
 ```
-1. Replace the above paths with the actual paths to the mod files on your PC.
+3. Replace the above paths with the actual paths to the mod files on your PC.
